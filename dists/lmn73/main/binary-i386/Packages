@@ -163,7 +163,7 @@ MD5sum: 6d5a7d14912235193acf8368dcc9de5c
 Description: Tools for the linuxmuster.net 7 server.
 
 Package: linuxmuster-webui7
-Version: 7.3.48
+Version: 7.3.49
 Architecture: all
 Maintainer: Arnaud Kientz <arnaud@linuxmuster.net>
 Installed-Size: 18027
@@ -171,11 +171,11 @@ Depends: python3-pip, python3-dev, python3-jinja2, python3-lxml, python3-venv, l
 Homepage: www.linuxmuster.net
 Priority: optional
 Section: admin
-Filename: pool/main/l/linuxmuster-webui7/linuxmuster-webui7_7.3.48_all.deb
-Size: 836716
-SHA256: 6f3fb8a5701e834fe4df596263e0a58fc1daf539b2a883f4523c1331966c74a2
-SHA1: 7bdbf03c3ba16bcec81eb2837edcccb57f2d29e5
-MD5sum: cd2784bf9bdf88037e0580cc9ae5362d
+Filename: pool/main/l/linuxmuster-webui7/linuxmuster-webui7_7.3.49_all.deb
+Size: 836714
+SHA256: 54f6ba6468dd7968ab3a6e2c1426342cc4b187fc1857ec300d5b0f5ff29e48c8
+SHA1: ce963eceeae3b9ec966588791a723e7536bdea1b
+MD5sum: efd53040ab4cb01b454412a5369e080c
 Description: Next generation web-based management tool for linuxmuster.net v7.x
 
 Package: sophomorix-belwue-mail
