@@ -1,0 +1,32 @@
+Format: 1.8
+Date: Tue, 15 Dec 2026 11:46:37 +0100
+Source: linuxmuster-webui7
+Binary: linuxmuster-webui7
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 7.4.16
+Distribution: lmn74
+Urgency: medium
+Maintainer: Arnaud Kientz <arnaud@linuxmuster.net>
+Changed-By: Arnaud Kientz <arnaud@linuxmuster.net>
+Description:
+ linuxmuster-webui7 - Next generation web-based management tool for linuxmuster.net v7.
+Changes:
+ linuxmuster-webui7 (7.4.16) lmn74; urgency=medium
+ .
+   * Security upgrade to Ajenti 2.2.19
+Checksums-Sha1:
+ eb014a14b49acc777f185225258cc81a9b63a762 565 linuxmuster-webui7_7.4.16.dsc
+ 04104d07c75325d79d9821d2a9436e7861fdfe18 1780330 linuxmuster-webui7_7.4.16.tar.gz
+ 91a6b40d158a1adecbf17ee2a081045f05a50f28 881702 linuxmuster-webui7_7.4.16_all.deb
+ b5b3eb6eda181df913d5a4f7794b73bd47585444 7808 linuxmuster-webui7_7.4.16_amd64.buildinfo
+Checksums-Sha256:
+ 93807e8ad84ed3c8686d0826134e50f59574ec7433de3b6df58ed769ffdff279 565 linuxmuster-webui7_7.4.16.dsc
+ 65589c59a1e271852a1a5432f487252ec4632fb24f40b671b66251080145cd2a 1780330 linuxmuster-webui7_7.4.16.tar.gz
+ a3d3009b33db917158b6d90196b1690a4ca2297675d44c317d59f99897654eeb 881702 linuxmuster-webui7_7.4.16_all.deb
+ 47c1ae2c3fb19222ac3a4c98a5551cf6ada7fee56b070061c60b8d51fedb3c14 7808 linuxmuster-webui7_7.4.16_amd64.buildinfo
+Files:
+ c4cf4871f0c0a2e65596aac02b525d21 565 admin optional linuxmuster-webui7_7.4.16.dsc
+ 6196f2d8d7ba7275d1a1a08fc81ae14d 1780330 admin optional linuxmuster-webui7_7.4.16.tar.gz
+ e5c1aa347d71e52ade3e5049ea80c2e4 881702 admin optional linuxmuster-webui7_7.4.16_all.deb
+ f6051406b9cbcad289b10a96db5e2481 7808 admin optional linuxmuster-webui7_7.4.16_amd64.buildinfo
